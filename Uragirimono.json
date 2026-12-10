@@ -62,11 +62,19 @@
       }
     },
     "13": {
-      "title": "13",
+      "title": "Episode 13",
       "volume": "3",
       "last_updated": "1795323814",
       "groups": {
         "KudouUsagi": "/proxy/api/imgchest/chapter/ne7b85n3v75"
+      }
+    },
+    "14": {
+      "title": "Episode 14",
+      "volume": "3",
+      "last_updated": "1796864657",
+      "groups": {
+        "KudouUsagi": "/proxy/api/imgchest/chapter/lqye9knem4d"
       }
     },
     "5.5": {
